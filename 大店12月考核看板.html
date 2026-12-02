@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>大店 12月考核看板</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-text-size-adjust:100%}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:#eef1f5;color:#1e293b;padding:12px;max-width:760px;margin:0 auto}
+.hd{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;padding:16px 18px;border-radius:14px;margin-bottom:12px}
+.hd h1{font-size:21px;font-weight:800;letter-spacing:.5px}
+.hd .sub{font-size:12px;opacity:.75;margin-top:5px}
+.hd .kpi{display:flex;gap:8px;margin-top:12px}
+.hd .kpi div{flex:1;background:rgba(255,255,255,.13);border-radius:9px;padding:8px 6px;text-align:center}
+.hd .kpi .v{font-size:19px;font-weight:800}
+.hd .kpi .l{font-size:10px;opacity:.8;margin-top:2px}
+.sec{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.sec h2{font-size:14px;font-weight:700;margin-bottom:10px;padding-left:9px;border-left:4px solid #1e3a8a;line-height:1.1}
+.pgrid{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.pcard{width:calc((100% - 28px)/5)}
+@media(max-width:620px){.pcard{width:calc((100% - 14px)/3)}}
+.pcard{border-radius:10px;padding:8px 6px;text-align:center;border:2px solid}
+.pcard.ok{background:#e8f7ee;border-color:#22c55e}
+.pcard.fail{background:#fff4e5;border-color:#f59e0b}
+.pcard.zero{background:#fdeaea;border-color:#ef4444}
+.prow1{display:flex;justify-content:center;gap:3px;align-items:center}
+.pname{font-size:13px;font-weight:800}
+.picon{font-size:12px}
+.pw{font-size:22px;font-weight:900;line-height:1.2;margin:2px 0}
+.pw .unit{font-size:10px;font-weight:600;margin-left:1px}
+.pdetail{font-size:9.5px;color:#64748b;line-height:1.35;min-height:26px;word-break:break-all}
+.pfoot{font-size:9px;color:#94a3b8;margin-top:3px;border-top:1px dashed #e2e8f0;padding-top:3px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{background:#f1f5f9;padding:7px 4px;font-size:10.5px;color:#475569;font-weight:700;text-align:center}
+td{padding:8px 4px;text-align:center;border-bottom:1px solid #eef2f7;font-size:12.5px}
+td.nm{font-weight:800;text-align:left;padding-left:8px}
+td.nm .sub{font-size:9px;color:#94a3b8;font-weight:400}
+td.big{font-weight:800;color:#1e3a8a;font-size:14px}
+td.pen{color:#ef4444;font-weight:700}
+.warn{color:#ef4444;font-size:10px;margin-left:2px}
+.sp{margin-bottom:11px}
+.sp:last-child{margin-bottom:0}
+.sph{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:5px}
+.rw{color:#c2410c;font-size:11px;background:#fff7ed;padding:1px 7px;border-radius:8px}
+.spbar{height:9px;background:#eef2f7;border-radius:5px;overflow:hidden}
+.spfill{height:100%;border-radius:5px}
+.spn{font-size:10.5px;color:#64748b;margin-top:4px}
+.spn b{font-size:13px}
+.rule{font-size:11px;color:#64748b;line-height:1.85}
+.rule b{color:#1e293b}
+.ft{text-align:center;color:#94a3b8;font-size:10px;padding:6px 0 14px}
+</style>
+</head>
+<body>
+
+<div class="hd">
+  <h1>🏪 大店 12月考核看板</h1>
+  <div class="sub">化念工号 FOIB00441 · 统计至 1日 · 更新 2026-12-02 15:10</div>
+  <div class="kpi">
+    <div><div class="v">2.95</div><div class="l">累计重点业务</div></div>
+    <div><div class="v">5</div><div class="l">在册人数</div></div>
+    <div><div class="v">10</div><div class="l">团队日目标</div></div>
+    <div><div class="v">310</div><div class="l">月度目标</div></div>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>1日考核（每人每天满2笔）</h2>
+  <div class="pgrid">
+    <div class="pcard fail">
+      <div class="prow1"><span class="pname">拖把</span><span class="picon">❌</span></div>
+      <div class="pw">0.6<span class="unit">笔</span></div>
+      <div class="pdetail">爱家会员1</div>
+      <div class="pfoot">徐云燕 · 底薪3500</div>
+    </div>
+    <div class="pcard fail">
+      <div class="prow1"><span class="pname">青青</span><span class="picon">❌</span></div>
+      <div class="pw">1<span class="unit">笔</span></div>
+      <div class="pdetail">平板1 V网1 开户1</div>
+      <div class="pfoot">李青 · 底薪2000</div>
+    </div>
+    <div class="pcard zero">
+      <div class="prow1"><span class="pname">帅</span><span class="picon">❌</span></div>
+      <div class="pw">0<span class="unit">笔</span></div>
+      <div class="pdetail">未报量</div>
+      <div class="pfoot">马帅 · 底薪3200</div>
+    </div>
+    <div class="pcard fail">
+      <div class="prow1"><span class="pname">施</span><span class="picon">❌</span></div>
+      <div class="pw">0.35<span class="unit">笔</span></div>
+      <div class="pdetail">开户1 电饭煲1</div>
+      <div class="pfoot">施俊康 · 底薪2000</div>
+    </div>
+    <div class="pcard fail">
+      <div class="prow1"><span class="pname">刀</span><span class="picon">❌</span></div>
+      <div class="pw">1<span class="unit">笔</span></div>
+      <div class="pdetail">手机终端1 V网1 开户1</div>
+      <div class="pfoot">刀晨 · 底薪2000</div>
+    </div>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>12月累计达成</h2>
+  <table>
+    <tr><th style="text-align:left;padding-left:8px">姓名</th><th>底薪</th><th>累计笔数</th><th>达标天</th><th>达标率</th><th>全勤300</th><th>扣款</th></tr>
+      <tr>
+        <td class="nm">拖把<div class="sub">徐云燕</div></td>
+        <td>3500</td>
+        <td class="big">0.6</td>
+        <td>0/1</td>
+        <td>0%</td>
+        <td>🔴<span class="warn">断1天</span></td>
+        <td class="pen">-35</td>
+      </tr>
+      <tr>
+        <td class="nm">青青<div class="sub">李青</div></td>
+        <td>2000</td>
+        <td class="big">1</td>
+        <td>0/1</td>
+        <td>0%</td>
+        <td>🔴<span class="warn">断1天</span></td>
+        <td class="pen">-20</td>
+      </tr>
+      <tr>
+        <td class="nm">帅<div class="sub">马帅</div></td>
+        <td>3200</td>
+        <td class="big">0</td>
+        <td>0/0</td>
+        <td>0%</td>
+        <td>🔴</td>
+        <td class="pen">-0</td>
+      </tr>
+      <tr>
+        <td class="nm">施<div class="sub">施俊康</div></td>
+        <td>2000</td>
+        <td class="big">0.35</td>
+        <td>0/1</td>
+        <td>0%</td>
+        <td>🔴<span class="warn">断1天</span></td>
+        <td class="pen">-20</td>
+      </tr>
+      <tr>
+        <td class="nm">刀<div class="sub">刀晨</div></td>
+        <td>2000</td>
+        <td class="big">1</td>
+        <td>0/1</td>
+        <td>0%</td>
+        <td>🔴<span class="warn">断1天</span></td>
+        <td class="pen">-20</td>
+      </tr>
+  </table>
+</div>
+
+<div class="sec">
+  <h2>专项进度</h2>
+  
+    <div class="sp">
+      <div class="sph"><span>V网专项</span><span class="rw">🎁1000元</span></div>
+      <div class="spbar"><div class="spfill" style="width:4%;background:#ef4444"></div></div>
+      <div class="spn"><b style="color:#ef4444">2</b> / 45 笔　满45笔→1000元</div>
+    </div>
+    <div class="sp">
+      <div class="sph"><span>爱家会员</span></div>
+      <div class="spbar"><div class="spfill" style="width:1%;background:#ef4444"></div></div>
+      <div class="spn"><b style="color:#ef4444">1</b> / 100 笔　月度冲刺目标</div>
+    </div>
+    <div class="sp">
+      <div class="sph"><span>40元Token包</span></div>
+      <div class="spbar"><div class="spfill" style="width:0%;background:#ef4444"></div></div>
+      <div class="spn"><b style="color:#ef4444">0</b> / 30 笔　挂化念工号</div>
+    </div>
+</div>
+
+<div class="sec">
+  <h2>考核规则（记住这几条）</h2>
+  <div class="rule">
+    <b>每天满2笔</b> → 底薪照发<br/>
+    只做<b>1笔</b> → 扣当天底薪30%<br/>
+    <b>0笔</b> → 扣当天底薪50%<br/>
+    连续3天不到2笔 → 谈话；谈完再一周不行 → 转承包或离职<br/>
+    <b>全勤奖300</b>：整月每天都满2笔，断一天就没有<br/>
+    <b>折算</b>：电饭煲0.35 · 爱家会员0.6 · AI机器人0.5<br/>
+    <b>不算重点业务</b>：开户、V网、套餐体检、邀评、小度、Token包、畅享包、流量包、彩铃、机顶盒包年、灵犀屏、摄像头
+  </div>
+</div>
+
+<div class="ft">🦐 大店考核看板 · 每晚报量自动更新</div>
+</body>
+</html>
